@@ -1,0 +1,9 @@
+{"tipo":"meta","titulo":"Festa de fim de ano da turma","meta_centavos":180000,"participantes":6,"prazo":"2026-12-20"}
+{"tipo":"contribuicao","nome":"Lia","valor_centavos":30000,"quando":"2026-12-10","descricao":"cota cheia"}
+{"tipo":"contribuicao","nome":"Rafa","valor_centavos":30000,"quando":"2026-12-10","descricao":"cota cheia"}
+{"tipo":"contribuicao","nome":"Theo","valor_centavos":15000,"quando":"2026-12-11","descricao":"primeira metade"}
+{"tipo":"contribuicao","nome":"Theo","valor_centavos":15000,"quando":"2026-12-11","descricao":"primeira metade"}
+{"tipo":"contribuicao","nome":"Mia","valor_centavos":30000,"quando":"2026-12-12","descricao":"cota cheia"}
+{"tipo":"despesa","nome":"Salão do bairro","valor_centavos":45000,"quando":"2026-12-13","descricao":"reserva do espaço","comprovante":true}
+{"tipo":"despesa","nome":"Mercado Central","valor_centavos":38250,"quando":"2026-12-14","descricao":"bebidas e descartáveis","comprovante":true}
+{"tipo":"despesa","nome":"Depósito de gelo","valor_centavos":2400,"quando":"2026-12-14","descricao":"gelo e carvão","comprovante":false}
