@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="ARA 254 Vaquinhas Transparentes">
+  <rect width="160" height="160" rx="34" fill="#050807"/>
+  <circle cx="80" cy="80" r="52" fill="none" stroke="#1a2e1a" stroke-width="16"/>
+  <circle cx="80" cy="80" r="52" fill="none" stroke="#a3e635" stroke-width="16"
+          stroke-linecap="round" stroke-dasharray="218 327" transform="rotate(-90 80 80)"/>
+  <text x="80" y="76" text-anchor="middle" font-family="sans-serif" font-size="26"
+        font-weight="bold" fill="#ecfccb">67%</text>
+  <text x="80" y="98" text-anchor="middle" font-family="sans-serif" font-size="12"
+        fill="#84cc16">da meta</text>
+</svg>
